@@ -1,0 +1,5 @@
+# 검증한 버전: k-wave-python 0.6.2 (Python 3.12)
+# 0.6.x 는 API 변경과 알려진 문제가 있어 버전을 고정함
+k-wave-python==0.6.2
+numpy
+matplotlib

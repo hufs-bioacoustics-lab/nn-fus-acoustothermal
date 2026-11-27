@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# 스크립트 실행 시 생성되는 결과 그림 (예시 그림은 images/ 에 보관)
+/*.png
+simulation/*.png
+
+# k-Wave 입출력 파일
+*.h5
+kwave_data/
+
+# 대용량 데이터셋·학습 결과 (git 대신 별도 저장소나 Git LFS 사용 권장)
+data/
+checkpoints/
